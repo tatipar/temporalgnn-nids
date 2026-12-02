@@ -25,6 +25,7 @@ Several scripts hard-code these paths; edit them before running elsewhere.
 | `nfv3_label_audit.py <day>` | Labels vs Liu rules, labeled sources, timing vs attack span, tail sources, matched-behaviour label rates, duplicates by host group, controls |
 | `pcap_dns_join.py <day>` | Join NF-v3 DNS flows to pcap DNS queries (host, source port, query ID); label rate per domain |
 | `pcap_host_checks.py wed thu` | Per-host capture span, MAC, contacts with the victim (scan time, connections initiated), packets with 13.58.225.34, duplicate packets; MAC comparison across days |
+| `test1_positives.py` | Rebuilds the historical split; where the original positives of test1 come from (timing vs attack span, victim/attacker/positive hosts, ports, prevalence with and without duplicates) |
 | `cicflowmeter_compare.py` | Label timing in CIC's own Thursday CSV vs the documented attack span |
 | `pcap_content_compare.py` | DNS domain mix and telemetry SNI of noise hosts vs same-image controls (cosine similarity) |
 | `pcap_content.py` | DNS query names and TLS SNI per source host (pure-Python pcap reader) |
