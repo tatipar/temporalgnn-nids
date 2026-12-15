@@ -29,6 +29,7 @@ Several scripts hard-code these paths; edit them before running elsewhere.
 | `cicflowmeter_compare.py` | Label timing in CIC's own Thursday CSV vs the documented attack span |
 | `pcap_content_compare.py` | DNS domain mix and telemetry SNI of noise hosts vs same-image controls (cosine similarity) |
 | `pcap_content.py` | DNS query names and TLS SNI per source host (pure-Python pcap reader) |
+| `pcap_rdp_compare.py` | RDP handshakes of the two external scanners, noise hosts vs same-image controls (Thursday): exact bytes of the first, unencrypted message in each direction and payload sizes of the encrypted ones |
 | `flow_stats_compare.py` | Flow statistics of noise-labeled hosts vs same-image controls vs others |
 | `matched_pairs.py` | Matched-behaviour test: alert rates at frozen thresholds by host group |
 | `matched_pairs_dedup.py` | Same test for experiment 3 (duplicates removed: M0_P0, M1_P0, MLP); rebuilds and verifies flow attribution from the CSV |
