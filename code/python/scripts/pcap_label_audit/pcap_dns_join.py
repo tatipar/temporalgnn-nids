@@ -2,8 +2,8 @@
 (key: source host, source port, DNS query ID) and measure label rates per queried domain.
 
 Usage: python3 -I pcap_dns_join.py wed|thu
-Writes dns_join_summary.json, dns_label_by_domain.csv, dns_label_by_name.csv to
-<CICIDS_DATA>/analysis/label_audit/<day>/.
+Writes dns_join_summary.json, dns_label_by_domain.csv, dns_label_by_name.csv (unique flows) and the
+*_rows.csv variants (rows as distributed, duplicates included) to <CICIDS_DATA>/analysis/label_audit/<day>/.
 """
 import json
 import os
@@ -49,25 +49,35 @@ n_query_packets = len(q)
 q = q.drop_duplicates(['src', 'sport', 'qid'])
 
 df = load(C['csv'])
-n = df[df.IPV4_SRC_ADDR.isin(q.src.unique()) & (df.L4_DST_PORT == 53)].drop_duplicates(KEY)
-m = n.merge(q, left_on=['IPV4_SRC_ADDR', 'L4_SRC_PORT', 'DNS_QUERY_ID'], right_on=['src', 'sport', 'qid'], how='left')
-S = dict(hosts=sorted(q.src.unique().tolist()), query_packets=n_query_packets,
-         nfv3_dns_flows=len(n), matched_share=round(float(m.qname.notna().mean()), 4),
-         median_abs_time_offset_s=round(float((m.FLOW_START_MILLISECONDS / 1000 - m.t).abs().median()), 3))
-m = m[m.qname.notna()].copy()
-S['label_rate_per_host'] = m.groupby('IPV4_SRC_ADDR').Label.mean().round(3).to_dict()
-m['domain'] = m.qname.str.split('.').str[-2:].str.join('.')
-g = m.groupby('domain').agg(flows=('Label', 'size'), label_rate=('Label', 'mean'), hosts=('IPV4_SRC_ADDR', 'nunique'))
-g.sort_values('flows', ascending=False).round(3).to_csv(f'{OUT}/dns_label_by_domain.csv')
-gn = m.groupby('qname').Label.agg(flows='size', label_rate='mean')
-gn.sort_values('flows', ascending=False).round(3).to_csv(f'{OUT}/dns_label_by_name.csv')
-big = gn[gn.flows >= 10]
-S['names_with_10plus_queries'] = dict(
-    names=len(big), mixed_label_share=round(float(((big.label_rate > 0) & (big.label_rate < 1)).mean()), 3),
-    never_labeled=int((big.label_rate == 0).sum()), always_labeled=int((big.label_rate == 1).sum()))
-dom5 = g[g.flows >= 5]
-S['domains_with_5plus_queries'] = dict(domains=len(dom5), never_labeled=int((dom5.label_rate == 0).sum()),
-                                      always_labeled=int((dom5.label_rate == 1).sum()))
-S['top_domains'] = g.sort_values('flows', ascending=False).head(15).round(3).to_dict('index')
+S = dict(hosts=sorted(q.src.unique().tolist()), query_packets=n_query_packets)
+
+
+def name_stats(gn):
+    big = gn[gn.flows >= 10]
+    return dict(names=len(big), mixed_label_share=round(float(((big.label_rate > 0) & (big.label_rate < 1)).mean()), 3),
+                never_labeled=int((big.label_rate == 0).sum()), always_labeled=int((big.label_rate == 1).sum()))
+
+
+# Rows as distributed (duplicates included, the convention of the paper) and unique flows (KEY).
+all_rows = df[df.IPV4_SRC_ADDR.isin(q.src.unique()) & (df.L4_DST_PORT == 53)]
+for tag, n in (('rows', all_rows), ('dedup', all_rows.drop_duplicates(KEY))):
+    m = n.merge(q, left_on=['IPV4_SRC_ADDR', 'L4_SRC_PORT', 'DNS_QUERY_ID'], right_on=['src', 'sport', 'qid'], how='left')
+    sfx = '' if tag == 'dedup' else '_rows'
+    S[f'nfv3_dns_flows{sfx}'] = len(n)
+    S[f'matched_share{sfx}'] = round(float(m.qname.notna().mean()), 4)
+    if tag == 'dedup':
+        S['median_abs_time_offset_s'] = round(float((m.FLOW_START_MILLISECONDS / 1000 - m.t).abs().median()), 3)
+    m = m[m.qname.notna()].copy()
+    S[f'label_rate_per_host{sfx}'] = m.groupby('IPV4_SRC_ADDR').Label.mean().round(3).to_dict()
+    m['domain'] = m.qname.str.split('.').str[-2:].str.join('.')
+    g = m.groupby('domain').agg(flows=('Label', 'size'), label_rate=('Label', 'mean'), hosts=('IPV4_SRC_ADDR', 'nunique'))
+    g.sort_values('flows', ascending=False).round(3).to_csv(f'{OUT}/dns_label_by_domain{sfx}.csv')
+    gn = m.groupby('qname').Label.agg(flows='size', label_rate='mean')
+    gn.sort_values('flows', ascending=False).round(3).to_csv(f'{OUT}/dns_label_by_name{sfx}.csv')
+    S[f'names_with_10plus_queries{sfx}'] = name_stats(gn)
+    dom5 = g[g.flows >= 5]
+    S[f'domains_with_5plus_queries{sfx}'] = dict(domains=len(dom5), never_labeled=int((dom5.label_rate == 0).sum()),
+                                                always_labeled=int((dom5.label_rate == 1).sum()))
+    S[f'top_domains{sfx}'] = g.sort_values('flows', ascending=False).head(15).round(3).to_dict('index')
 json.dump(S, open(f'{OUT}/dns_join_summary.json', 'w'), indent=2)
 print(json.dumps(S, indent=2))
