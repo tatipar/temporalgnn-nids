@@ -1,8 +1,8 @@
 """Load an NF-v3 day CSV with timestamps, original and corrected labels, and duplicate counts."""
 import os, sys
 import pandas as pd
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from nfv3_relabel import relabel_chunk
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
+from utils.nfv3_relabel import relabel_chunk
 
 KEY = ['FLOW_START_MILLISECONDS', 'IPV4_SRC_ADDR', 'L4_SRC_PORT', 'IPV4_DST_ADDR', 'L4_DST_PORT', 'PROTOCOL']
 

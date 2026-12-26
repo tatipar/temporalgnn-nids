@@ -1,0 +1,316 @@
+model,paper_name,seed,champion,type,group,flows,alert_rate
+MLP,Flow MLP,42,False,DNS,positive,60425,0.0007778237484484899
+MLP,Flow MLP,42,False,DNS,control,34288,0.0002624825011665889
+MLP,Flow MLP,42,False,DNS,other,691413,0.0004266625012836033
+MLP,Flow MLP,42,False,Telemetry,positive,1120,0.0
+MLP,Flow MLP,42,False,Telemetry,control,321,0.0
+MLP,Flow MLP,42,False,Telemetry,other,6723,0.00014874312063067083
+MLP,Flow MLP,42,False,RDP,positive,3041,0.0
+MLP,Flow MLP,42,False,RDP,control,1719,0.0
+MLP,Flow MLP,42,False,RDP,other,46994,2.1279312252627994e-05
+MLP,Flow MLP,123,False,DNS,positive,60425,0.0016218452627223831
+MLP,Flow MLP,123,False,DNS,control,34288,0.0006416238917405507
+MLP,Flow MLP,123,False,DNS,other,691413,0.0010832888591912504
+MLP,Flow MLP,123,False,Telemetry,positive,1120,0.0
+MLP,Flow MLP,123,False,Telemetry,control,321,0.0
+MLP,Flow MLP,123,False,Telemetry,other,6723,0.00014874312063067083
+MLP,Flow MLP,123,False,RDP,positive,3041,0.0
+MLP,Flow MLP,123,False,RDP,control,1719,0.0
+MLP,Flow MLP,123,False,RDP,other,46994,4.255862450525599e-05
+MLP,Flow MLP,777,True,DNS,positive,60425,0.0
+MLP,Flow MLP,777,True,DNS,control,34288,0.0
+MLP,Flow MLP,777,True,DNS,other,691413,0.0
+MLP,Flow MLP,777,True,Telemetry,positive,1120,0.0
+MLP,Flow MLP,777,True,Telemetry,control,321,0.0
+MLP,Flow MLP,777,True,Telemetry,other,6723,0.0
+MLP,Flow MLP,777,True,RDP,positive,3041,0.0
+MLP,Flow MLP,777,True,RDP,control,1719,0.0
+MLP,Flow MLP,777,True,RDP,other,46994,2.1279312252627994e-05
+MLP,Flow MLP,2024,False,DNS,positive,60425,0.0
+MLP,Flow MLP,2024,False,DNS,control,34288,0.0
+MLP,Flow MLP,2024,False,DNS,other,691413,0.0
+MLP,Flow MLP,2024,False,Telemetry,positive,1120,0.0
+MLP,Flow MLP,2024,False,Telemetry,control,321,0.0
+MLP,Flow MLP,2024,False,Telemetry,other,6723,0.0
+MLP,Flow MLP,2024,False,RDP,positive,3041,0.0
+MLP,Flow MLP,2024,False,RDP,control,1719,0.0
+MLP,Flow MLP,2024,False,RDP,other,46994,6.383793675788398e-05
+MLP,Flow MLP,99,False,DNS,positive,60425,0.0
+MLP,Flow MLP,99,False,DNS,control,34288,0.0
+MLP,Flow MLP,99,False,DNS,other,691413,1.012419494571262e-05
+MLP,Flow MLP,99,False,Telemetry,positive,1120,0.0
+MLP,Flow MLP,99,False,Telemetry,control,321,0.0
+MLP,Flow MLP,99,False,Telemetry,other,6723,0.0
+MLP,Flow MLP,99,False,RDP,positive,3041,0.0
+MLP,Flow MLP,99,False,RDP,control,1719,0.0
+MLP,Flow MLP,99,False,RDP,other,46994,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,42,True,DNS,positive,60425,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,42,True,DNS,control,34288,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,42,True,DNS,other,691413,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,42,True,Telemetry,positive,1120,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,42,True,Telemetry,control,321,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,42,True,Telemetry,other,6723,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,42,True,RDP,positive,3041,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,42,True,RDP,control,1719,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,42,True,RDP,other,46994,4.255862450525599e-05
+Global traffic MLP-GRU,Global-traffic MLP-GRU,123,False,DNS,positive,60425,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,123,False,DNS,control,34288,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,123,False,DNS,other,691413,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,123,False,Telemetry,positive,1120,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,123,False,Telemetry,control,321,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,123,False,Telemetry,other,6723,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,123,False,RDP,positive,3041,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,123,False,RDP,control,1719,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,123,False,RDP,other,46994,2.1279312252627994e-05
+Global traffic MLP-GRU,Global-traffic MLP-GRU,777,False,DNS,positive,60425,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,777,False,DNS,control,34288,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,777,False,DNS,other,691413,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,777,False,Telemetry,positive,1120,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,777,False,Telemetry,control,321,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,777,False,Telemetry,other,6723,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,777,False,RDP,positive,3041,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,777,False,RDP,control,1719,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,777,False,RDP,other,46994,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,2024,False,DNS,positive,60425,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,2024,False,DNS,control,34288,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,2024,False,DNS,other,691413,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,2024,False,Telemetry,positive,1120,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,2024,False,Telemetry,control,321,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,2024,False,Telemetry,other,6723,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,2024,False,RDP,positive,3041,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,2024,False,RDP,control,1719,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,2024,False,RDP,other,46994,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,99,False,DNS,positive,60425,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,99,False,DNS,control,34288,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,99,False,DNS,other,691413,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,99,False,Telemetry,positive,1120,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,99,False,Telemetry,control,321,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,99,False,Telemetry,other,6723,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,99,False,RDP,positive,3041,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,99,False,RDP,control,1719,0.0
+Global traffic MLP-GRU,Global-traffic MLP-GRU,99,False,RDP,other,46994,0.0
+Host history MLP-GRU,Host-history MLP-GRU,42,False,DNS,positive,60425,0.9517583781547373
+Host history MLP-GRU,Host-history MLP-GRU,42,False,DNS,control,34288,0.0002333177788147457
+Host history MLP-GRU,Host-history MLP-GRU,42,False,DNS,other,691413,0.0020060369128147722
+Host history MLP-GRU,Host-history MLP-GRU,42,False,Telemetry,positive,1120,0.96875
+Host history MLP-GRU,Host-history MLP-GRU,42,False,Telemetry,control,321,0.0
+Host history MLP-GRU,Host-history MLP-GRU,42,False,Telemetry,other,6723,0.0019336605681987207
+Host history MLP-GRU,Host-history MLP-GRU,42,False,RDP,positive,3041,0.9533048339362052
+Host history MLP-GRU,Host-history MLP-GRU,42,False,RDP,control,1719,0.0011634671320535194
+Host history MLP-GRU,Host-history MLP-GRU,42,False,RDP,other,46994,0.0014682725454313317
+Host history MLP-GRU,Host-history MLP-GRU,123,False,DNS,positive,60425,0.9885146876292925
+Host history MLP-GRU,Host-history MLP-GRU,123,False,DNS,control,34288,0.0
+Host history MLP-GRU,Host-history MLP-GRU,123,False,DNS,other,691413,0.0022764975492216666
+Host history MLP-GRU,Host-history MLP-GRU,123,False,Telemetry,positive,1120,0.8267857142857142
+Host history MLP-GRU,Host-history MLP-GRU,123,False,Telemetry,control,321,0.0
+Host history MLP-GRU,Host-history MLP-GRU,123,False,Telemetry,other,6723,0.0010412018444146958
+Host history MLP-GRU,Host-history MLP-GRU,123,False,RDP,positive,3041,0.9717198290036172
+Host history MLP-GRU,Host-history MLP-GRU,123,False,RDP,control,1719,0.0
+Host history MLP-GRU,Host-history MLP-GRU,123,False,RDP,other,46994,0.00023407243477890794
+Host history MLP-GRU,Host-history MLP-GRU,777,False,DNS,positive,60425,0.9536284650393049
+Host history MLP-GRU,Host-history MLP-GRU,777,False,DNS,control,34288,0.008341110592627158
+Host history MLP-GRU,Host-history MLP-GRU,777,False,DNS,other,691413,0.012918472750729304
+Host history MLP-GRU,Host-history MLP-GRU,777,False,Telemetry,positive,1120,0.9919642857142857
+Host history MLP-GRU,Host-history MLP-GRU,777,False,Telemetry,control,321,0.037383177570093455
+Host history MLP-GRU,Host-history MLP-GRU,777,False,Telemetry,other,6723,0.0035698348951361
+Host history MLP-GRU,Host-history MLP-GRU,777,False,RDP,positive,3041,0.9921078592568234
+Host history MLP-GRU,Host-history MLP-GRU,777,False,RDP,control,1719,0.0
+Host history MLP-GRU,Host-history MLP-GRU,777,False,RDP,other,46994,0.00027663105928416395
+Host history MLP-GRU,Host-history MLP-GRU,2024,True,DNS,positive,60425,0.9917749275961937
+Host history MLP-GRU,Host-history MLP-GRU,2024,True,DNS,control,34288,0.01271581894540364
+Host history MLP-GRU,Host-history MLP-GRU,2024,True,DNS,other,691413,0.001737022589971551
+Host history MLP-GRU,Host-history MLP-GRU,2024,True,Telemetry,positive,1120,0.08928571428571429
+Host history MLP-GRU,Host-history MLP-GRU,2024,True,Telemetry,control,321,0.0
+Host history MLP-GRU,Host-history MLP-GRU,2024,True,Telemetry,other,6723,0.0
+Host history MLP-GRU,Host-history MLP-GRU,2024,True,RDP,positive,3041,0.6632686616244656
+Host history MLP-GRU,Host-history MLP-GRU,2024,True,RDP,control,1719,0.0
+Host history MLP-GRU,Host-history MLP-GRU,2024,True,RDP,other,46994,0.0
+Host history MLP-GRU,Host-history MLP-GRU,99,False,DNS,positive,60425,0.9551344642118329
+Host history MLP-GRU,Host-history MLP-GRU,99,False,DNS,control,34288,0.003558096126924872
+Host history MLP-GRU,Host-history MLP-GRU,99,False,DNS,other,691413,0.0008880365280953641
+Host history MLP-GRU,Host-history MLP-GRU,99,False,Telemetry,positive,1120,0.7964285714285714
+Host history MLP-GRU,Host-history MLP-GRU,99,False,Telemetry,control,321,0.0
+Host history MLP-GRU,Host-history MLP-GRU,99,False,Telemetry,other,6723,0.00014874312063067083
+Host history MLP-GRU,Host-history MLP-GRU,99,False,RDP,positive,3041,0.8247287076619533
+Host history MLP-GRU,Host-history MLP-GRU,99,False,RDP,control,1719,0.0
+Host history MLP-GRU,Host-history MLP-GRU,99,False,RDP,other,46994,2.1279312252627994e-05
+M0_P0,Endpoint-summary model,42,False,DNS,positive,60425,0.2386263963591229
+M0_P0,Endpoint-summary model,42,False,DNS,control,34288,0.00872025198320112
+M0_P0,Endpoint-summary model,42,False,DNS,other,691413,0.01245999135104489
+M0_P0,Endpoint-summary model,42,False,Telemetry,positive,1120,0.0
+M0_P0,Endpoint-summary model,42,False,Telemetry,control,321,0.0
+M0_P0,Endpoint-summary model,42,False,Telemetry,other,6723,0.0
+M0_P0,Endpoint-summary model,42,False,RDP,positive,3041,0.0
+M0_P0,Endpoint-summary model,42,False,RDP,control,1719,0.0
+M0_P0,Endpoint-summary model,42,False,RDP,other,46994,0.0
+M0_P0,Endpoint-summary model,123,False,DNS,positive,60425,0.033214729002896154
+M0_P0,Endpoint-summary model,123,False,DNS,control,34288,0.014407372841810547
+M0_P0,Endpoint-summary model,123,False,DNS,other,691413,0.015748908394837818
+M0_P0,Endpoint-summary model,123,False,Telemetry,positive,1120,0.0
+M0_P0,Endpoint-summary model,123,False,Telemetry,control,321,0.0
+M0_P0,Endpoint-summary model,123,False,Telemetry,other,6723,0.0
+M0_P0,Endpoint-summary model,123,False,RDP,positive,3041,0.0
+M0_P0,Endpoint-summary model,123,False,RDP,control,1719,0.0
+M0_P0,Endpoint-summary model,123,False,RDP,other,46994,0.0
+M0_P0,Endpoint-summary model,777,False,DNS,positive,60425,0.2928258171286719
+M0_P0,Endpoint-summary model,777,False,DNS,control,34288,0.012220018665422305
+M0_P0,Endpoint-summary model,777,False,DNS,other,691413,0.01979569374599552
+M0_P0,Endpoint-summary model,777,False,Telemetry,positive,1120,0.0
+M0_P0,Endpoint-summary model,777,False,Telemetry,control,321,0.0
+M0_P0,Endpoint-summary model,777,False,Telemetry,other,6723,0.0
+M0_P0,Endpoint-summary model,777,False,RDP,positive,3041,0.0
+M0_P0,Endpoint-summary model,777,False,RDP,control,1719,0.0
+M0_P0,Endpoint-summary model,777,False,RDP,other,46994,0.0
+M0_P0,Endpoint-summary model,2024,True,DNS,positive,60425,0.3214894497310716
+M0_P0,Endpoint-summary model,2024,True,DNS,control,34288,0.01816962202519832
+M0_P0,Endpoint-summary model,2024,True,DNS,other,691413,0.023210440069828017
+M0_P0,Endpoint-summary model,2024,True,Telemetry,positive,1120,0.0
+M0_P0,Endpoint-summary model,2024,True,Telemetry,control,321,0.0
+M0_P0,Endpoint-summary model,2024,True,Telemetry,other,6723,0.0
+M0_P0,Endpoint-summary model,2024,True,RDP,positive,3041,0.0
+M0_P0,Endpoint-summary model,2024,True,RDP,control,1719,0.0
+M0_P0,Endpoint-summary model,2024,True,RDP,other,46994,0.0
+M0_P0,Endpoint-summary model,99,False,DNS,positive,60425,0.30065370293752586
+M0_P0,Endpoint-summary model,99,False,DNS,control,34288,0.017848810079328044
+M0_P0,Endpoint-summary model,99,False,DNS,other,691413,0.01709253369549025
+M0_P0,Endpoint-summary model,99,False,Telemetry,positive,1120,0.3151785714285714
+M0_P0,Endpoint-summary model,99,False,Telemetry,control,321,0.018691588785046728
+M0_P0,Endpoint-summary model,99,False,Telemetry,other,6723,0.023947642421538004
+M0_P0,Endpoint-summary model,99,False,RDP,positive,3041,0.0
+M0_P0,Endpoint-summary model,99,False,RDP,control,1719,0.0
+M0_P0,Endpoint-summary model,99,False,RDP,other,46994,0.0
+M0_P1,Message-passing variant,42,False,DNS,positive,60425,0.3670004137360364
+M0_P1,Message-passing variant,42,False,DNS,control,34288,0.06299580027998133
+M0_P1,Message-passing variant,42,False,DNS,other,691413,0.0654413498155227
+M0_P1,Message-passing variant,42,False,Telemetry,positive,1120,0.0
+M0_P1,Message-passing variant,42,False,Telemetry,control,321,0.0
+M0_P1,Message-passing variant,42,False,Telemetry,other,6723,0.0
+M0_P1,Message-passing variant,42,False,RDP,positive,3041,0.0
+M0_P1,Message-passing variant,42,False,RDP,control,1719,0.0
+M0_P1,Message-passing variant,42,False,RDP,other,46994,2.1279312252627994e-05
+M0_P1,Message-passing variant,123,True,DNS,positive,60425,0.28671907323127843
+M0_P1,Message-passing variant,123,True,DNS,control,34288,0.009945170321978536
+M0_P1,Message-passing variant,123,True,DNS,other,691413,0.012206886477402073
+M0_P1,Message-passing variant,123,True,Telemetry,positive,1120,0.0
+M0_P1,Message-passing variant,123,True,Telemetry,control,321,0.0
+M0_P1,Message-passing variant,123,True,Telemetry,other,6723,0.0
+M0_P1,Message-passing variant,123,True,RDP,positive,3041,0.0
+M0_P1,Message-passing variant,123,True,RDP,control,1719,0.0
+M0_P1,Message-passing variant,123,True,RDP,other,46994,0.0
+M0_P1,Message-passing variant,777,False,DNS,positive,60425,0.29603640877120396
+M0_P1,Message-passing variant,777,False,DNS,control,34288,0.013882407839477369
+M0_P1,Message-passing variant,777,False,DNS,other,691413,0.018901871963645463
+M0_P1,Message-passing variant,777,False,Telemetry,positive,1120,0.0
+M0_P1,Message-passing variant,777,False,Telemetry,control,321,0.0
+M0_P1,Message-passing variant,777,False,Telemetry,other,6723,0.0
+M0_P1,Message-passing variant,777,False,RDP,positive,3041,0.0
+M0_P1,Message-passing variant,777,False,RDP,control,1719,0.0
+M0_P1,Message-passing variant,777,False,RDP,other,46994,2.1279312252627994e-05
+M0_P1,Message-passing variant,2024,False,DNS,positive,60425,0.2581878361605296
+M0_P1,Message-passing variant,2024,False,DNS,control,34288,0.011024265048996734
+M0_P1,Message-passing variant,2024,False,DNS,other,691413,0.01310504720044315
+M0_P1,Message-passing variant,2024,False,Telemetry,positive,1120,0.0
+M0_P1,Message-passing variant,2024,False,Telemetry,control,321,0.0
+M0_P1,Message-passing variant,2024,False,Telemetry,other,6723,0.0
+M0_P1,Message-passing variant,2024,False,RDP,positive,3041,0.0
+M0_P1,Message-passing variant,2024,False,RDP,control,1719,0.0
+M0_P1,Message-passing variant,2024,False,RDP,other,46994,2.1279312252627994e-05
+M0_P1,Message-passing variant,99,False,DNS,positive,60425,0.28671907323127843
+M0_P1,Message-passing variant,99,False,DNS,control,34288,0.010936770881941204
+M0_P1,Message-passing variant,99,False,DNS,other,691413,0.013285836395902305
+M0_P1,Message-passing variant,99,False,Telemetry,positive,1120,0.0
+M0_P1,Message-passing variant,99,False,Telemetry,control,321,0.0
+M0_P1,Message-passing variant,99,False,Telemetry,other,6723,0.0
+M0_P1,Message-passing variant,99,False,RDP,positive,3041,0.0
+M0_P1,Message-passing variant,99,False,RDP,control,1719,0.0
+M0_P1,Message-passing variant,99,False,RDP,other,46994,4.255862450525599e-05
+M1_P0,Memory variant,42,False,DNS,positive,60425,1.0
+M1_P0,Memory variant,42,False,DNS,control,34288,0.005191320578628092
+M1_P0,Memory variant,42,False,DNS,other,691413,0.010650653082889677
+M1_P0,Memory variant,42,False,Telemetry,positive,1120,0.8276785714285714
+M1_P0,Memory variant,42,False,Telemetry,control,321,0.0
+M1_P0,Memory variant,42,False,Telemetry,other,6723,0.008180871634686896
+M1_P0,Memory variant,42,False,RDP,positive,3041,0.9993423216047352
+M1_P0,Memory variant,42,False,RDP,control,1719,0.002326934264107039
+M1_P0,Memory variant,42,False,RDP,other,46994,0.010533259565050858
+M1_P0,Memory variant,123,False,DNS,positive,60425,1.0
+M1_P0,Memory variant,123,False,DNS,control,34288,0.1364034064395707
+M1_P0,Memory variant,123,False,DNS,other,691413,0.008160101126244372
+M1_P0,Memory variant,123,False,Telemetry,positive,1120,0.5883928571428572
+M1_P0,Memory variant,123,False,Telemetry,control,321,0.0
+M1_P0,Memory variant,123,False,Telemetry,other,6723,0.0019336605681987207
+M1_P0,Memory variant,123,False,RDP,positive,3041,0.9789542913515291
+M1_P0,Memory variant,123,False,RDP,control,1719,0.014543339150668994
+M1_P0,Memory variant,123,False,RDP,other,46994,0.0027875899050942674
+M1_P0,Memory variant,777,False,DNS,positive,60425,0.9955812991311543
+M1_P0,Memory variant,777,False,DNS,control,34288,0.01254083061129258
+M1_P0,Memory variant,777,False,DNS,other,691413,0.0037662005198050947
+M1_P0,Memory variant,777,False,Telemetry,positive,1120,0.9705357142857143
+M1_P0,Memory variant,777,False,Telemetry,control,321,0.0
+M1_P0,Memory variant,777,False,Telemetry,other,6723,0.002379889930090733
+M1_P0,Memory variant,777,False,RDP,positive,3041,0.9957250904307794
+M1_P0,Memory variant,777,False,RDP,control,1719,0.0
+M1_P0,Memory variant,777,False,RDP,other,46994,0.0032982933991573394
+M1_P0,Memory variant,2024,True,DNS,positive,60425,0.9955316508067853
+M1_P0,Memory variant,2024,True,DNS,control,34288,0.00020415305646290246
+M1_P0,Memory variant,2024,True,DNS,other,691413,0.0003818267808097331
+M1_P0,Memory variant,2024,True,Telemetry,positive,1120,0.7526785714285714
+M1_P0,Memory variant,2024,True,Telemetry,control,321,0.0
+M1_P0,Memory variant,2024,True,Telemetry,other,6723,0.00029748624126134165
+M1_P0,Memory variant,2024,True,RDP,positive,3041,0.9848733969089115
+M1_P0,Memory variant,2024,True,RDP,control,1719,0.0
+M1_P0,Memory variant,2024,True,RDP,other,46994,0.0
+M1_P0,Memory variant,99,False,DNS,positive,60425,0.9172362432767894
+M1_P0,Memory variant,99,False,DNS,control,34288,0.00014582361175921604
+M1_P0,Memory variant,99,False,DNS,other,691413,0.0022649270407122807
+M1_P0,Memory variant,99,False,Telemetry,positive,1120,0.47946428571428573
+M1_P0,Memory variant,99,False,Telemetry,control,321,0.0
+M1_P0,Memory variant,99,False,Telemetry,other,6723,0.0014874312063067083
+M1_P0,Memory variant,99,False,RDP,positive,3041,0.04866820124958895
+M1_P0,Memory variant,99,False,RDP,control,1719,0.0
+M1_P0,Memory variant,99,False,RDP,other,46994,0.0014469932331787037
+M1_P1,ST-GNN,42,False,DNS,positive,60425,0.9976830781961109
+M1_P1,ST-GNN,42,False,DNS,control,34288,0.0
+M1_P1,ST-GNN,42,False,DNS,other,691413,0.0003586857637909614
+M1_P1,ST-GNN,42,False,Telemetry,positive,1120,0.9928571428571429
+M1_P1,ST-GNN,42,False,Telemetry,control,321,0.0
+M1_P1,ST-GNN,42,False,Telemetry,other,6723,0.00029748624126134165
+M1_P1,ST-GNN,42,False,RDP,positive,3041,0.9973692864189412
+M1_P1,ST-GNN,42,False,RDP,control,1719,0.0
+M1_P1,ST-GNN,42,False,RDP,other,46994,0.0
+M1_P1,ST-GNN,123,False,DNS,positive,60425,0.9521886636326024
+M1_P1,ST-GNN,123,False,DNS,control,34288,0.0010207652823145123
+M1_P1,ST-GNN,123,False,DNS,other,691413,0.000156201864876709
+M1_P1,ST-GNN,123,False,Telemetry,positive,1120,0.8517857142857143
+M1_P1,ST-GNN,123,False,Telemetry,control,321,0.0
+M1_P1,ST-GNN,123,False,Telemetry,other,6723,0.00029748624126134165
+M1_P1,ST-GNN,123,False,RDP,positive,3041,0.9342321604735284
+M1_P1,ST-GNN,123,False,RDP,control,1719,0.0
+M1_P1,ST-GNN,123,False,RDP,other,46994,0.00010639656126313997
+M1_P1,ST-GNN,777,False,DNS,positive,60425,0.9965908150599917
+M1_P1,ST-GNN,777,False,DNS,control,34288,0.0029456369575361642
+M1_P1,ST-GNN,777,False,DNS,other,691413,0.00118597712221205
+M1_P1,ST-GNN,777,False,Telemetry,positive,1120,0.8178571428571428
+M1_P1,ST-GNN,777,False,Telemetry,control,321,0.0
+M1_P1,ST-GNN,777,False,Telemetry,other,6723,0.00014874312063067083
+M1_P1,ST-GNN,777,False,RDP,positive,3041,0.9960539296284117
+M1_P1,ST-GNN,777,False,RDP,control,1719,0.0
+M1_P1,ST-GNN,777,False,RDP,other,46994,0.0011490828616419117
+M1_P1,ST-GNN,2024,True,DNS,positive,60425,0.9670004137360364
+M1_P1,ST-GNN,2024,True,DNS,control,34288,0.0
+M1_P1,ST-GNN,2024,True,DNS,other,691413,7.665461887468127e-05
+M1_P1,ST-GNN,2024,True,Telemetry,positive,1120,0.7017857142857142
+M1_P1,ST-GNN,2024,True,Telemetry,control,321,0.0
+M1_P1,ST-GNN,2024,True,Telemetry,other,6723,0.0
+M1_P1,ST-GNN,2024,True,RDP,positive,3041,0.6783952647155541
+M1_P1,ST-GNN,2024,True,RDP,control,1719,0.0
+M1_P1,ST-GNN,2024,True,RDP,other,46994,0.0
+M1_P1,ST-GNN,99,False,DNS,positive,60425,0.9576334298717418
+M1_P1,ST-GNN,99,False,DNS,control,34288,2.916472235184321e-05
+M1_P1,ST-GNN,99,False,DNS,other,691413,0.0006841063156174385
+M1_P1,ST-GNN,99,False,Telemetry,positive,1120,0.5973214285714286
+M1_P1,ST-GNN,99,False,Telemetry,control,321,0.0
+M1_P1,ST-GNN,99,False,Telemetry,other,6723,0.00014874312063067083
+M1_P1,ST-GNN,99,False,RDP,positive,3041,0.8957579743505426
+M1_P1,ST-GNN,99,False,RDP,control,1719,0.0
+M1_P1,ST-GNN,99,False,RDP,other,46994,6.383793675788398e-05

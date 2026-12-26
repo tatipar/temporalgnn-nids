@@ -1,6 +1,6 @@
-# Retraining on deduplicated NF-v3 with corrected labels
+# Retraining on NF-v3 without duplicate rows
 
-Branch `feat/fair-comparison-corrected`. The protocol is the historical fair comparison
+The protocol is that of the main comparison, called *historical* in the code
 (30 s start-time windows, 32 edge features, identical models, trainer, thresholds and champion
 rule; utilities pinned at `2262b53`). Three inputs can change:
 
@@ -17,7 +17,7 @@ rule; utilities pinned at `2262b53`). Three inputs can change:
    combination is refused. The output bias is recomputed with the historical rule,
    logit(training-flow prevalence).
 
-**Plan (2026-11-04).** The paper uses the historical split everywhere. The only GNN run is
+The paper uses the historical split everywhere. The only neural models retrained with these inputs are those of
 **experiment 3**: original labels, duplicates removed, historical split, cells `M0_P0` and `M1_P0`
 plus the MLP. It differs from the historical comparison only in the removed duplicates. These
 are the notebook defaults.
@@ -63,7 +63,7 @@ generator and re-run it; do not edit the generated notebooks by hand.
 Every notebook has `LABEL_MODE` and `SPLIT_MODE` at the top. The defaults (`original`,
 `historical`) are experiment 3; keep them identical across the four notebooks.
 
-1. `cic_ids2018_v3_graph_creation_dedup.ipynb`. On the first run it clones this branch and writes
+1. `cic_ids2018_v3_graph_creation_dedup.ipynb`. On the first run it clones this repository and writes
    the deduplicated CSVs to `nids-mitre/data/cicids2018-v3-dedup/`. Then it builds
    `nids-mitre/dataset_processed_dedup_<split>_<label>/` (train/val/test, scaler,
    `build_manifest.json`, `ip_map.json`).

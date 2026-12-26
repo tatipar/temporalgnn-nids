@@ -3,11 +3,13 @@
 Compares alert rates (frozen validation thresholds) and median scores for the same behaviour
 coming from the nine noise-labeled .69 hosts versus all other hosts, on Test 2 (Thursday).
 """
-import glob, json, sys
+import glob, json, os, sys
 import numpy as np, pandas as pd
 
-BASE = '/home/tati/data/nids-mitre-results/extracted'
-OUT = '/home/tati/data/cic-ids2018/analysis/matched'
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from audit_config import MATCHED as OUT, RESULTS as BASE  # noqa: E402
+
+os.makedirs(OUT, exist_ok=True)
 run = glob.glob(f'{BASE}/paper_eight_models_ip_label_audit_v1/run_*')[0]
 man = json.load(open(f'{run}/analysis_manifest.json'))
 paths = {

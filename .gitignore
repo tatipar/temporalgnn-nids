@@ -26,3 +26,7 @@ Thumbs.db
 paper/
 propuesta/
 paper_draft_local/
+
+# Local material that is not part of the repository
+abstracts/
+/*.pdf

@@ -8,10 +8,10 @@ import hashlib, json, sys
 from pathlib import Path
 import numpy as np, pandas as pd
 REPO = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(REPO))
+sys.path[:0] = [str(REPO), str(Path(__file__).resolve().parent)]
+from audit_config import DAYS, RESULTS
 from utils.nfv3_dedup import DEDUP_KEY
-CSV = Path.home() / 'Downloads/cicids2018v3_thu0103.csv'
-BASE = Path.home() / 'data/nids-mitre-results/extracted'
+CSV, BASE = Path(DAYS['thu']['csv']), Path(RESULTS)
 FACT = BASE / 'results_stgnn_factorial_dedup_historical_split_original_v1'
 OUT = Path(sys.argv[1])
 WINDOW = pd.Timedelta(seconds=30)

@@ -1,7 +1,8 @@
 """Versioned correction rules for NF-CSE-CIC-IDS2018-v3 Infiltration.
 
-The rules are transcribed from Liu et al.'s corrected CSE-CIC-IDS2018
-documentation, stored in ``docs/improved_cse_cic_ids2018_documentation_infiltration.md``.
+The rules are transcribed from the documentation of the corrected CSE-CIC-IDS2018
+of Liu et al. (IEEE CNS 2022), section 11 (Infiltration):
+https://intrusion-detection.distrinet-research.be/CNS2022/CSECICIDS2018.html
 They operate on Unix epoch milliseconds so that the implementation is not
 affected by Colab's local timezone.
 """

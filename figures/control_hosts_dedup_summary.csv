@@ -1,0 +1,19 @@
+paper_name,type,group,median,min,max
+Memory variant,DNS,positive,96,83,100
+Memory variant,Telemetry,positive,39,7,68
+Memory variant,RDP,positive,6,0,92
+Memory variant,DNS,control,0,0,0
+Memory variant,Telemetry,control,0,0,0
+Memory variant,RDP,control,0,0,0
+Endpoint-summary model,DNS,positive,29,20,30
+Endpoint-summary model,Telemetry,positive,0,0,0
+Endpoint-summary model,RDP,positive,0,0,1
+Endpoint-summary model,DNS,control,1,0,4
+Endpoint-summary model,Telemetry,control,0,0,0
+Endpoint-summary model,RDP,control,0,0,0
+Flow MLP,DNS,positive,0,0,0
+Flow MLP,Telemetry,positive,0,0,0
+Flow MLP,RDP,positive,0,0,0
+Flow MLP,DNS,control,0,0,0
+Flow MLP,Telemetry,control,0,0,0
+Flow MLP,RDP,control,0,0,0

@@ -1,0 +1,13 @@
+day,type,group,hosts,flows,labeled_pct
+wed,DNS,positive hosts,9,77156,68.4
+wed,DNS,other internal hosts,191,625739,0.0
+wed,Telemetry,positive hosts,9,2057,71.0
+wed,Telemetry,other internal hosts,82,6031,0.0
+wed,RDP,positive hosts,9,3998,47.7
+wed,RDP,other internal hosts,187,62300,0.0
+thu,DNS,positive hosts,8,60425,81.6
+thu,DNS,other internal hosts,193,725701,0.0
+thu,Telemetry,positive hosts,7,1120,99.3
+thu,Telemetry,other internal hosts,111,7044,0.0
+thu,RDP,positive hosts,8,3041,90.3
+thu,RDP,other internal hosts,187,48713,0.0

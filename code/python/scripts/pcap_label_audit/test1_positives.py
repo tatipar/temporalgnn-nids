@@ -18,8 +18,9 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 from audit_config import ATTACKER, DAYS, KEY, out_dir  # noqa: E402
-from nfv3_relabel import relabel_chunk  # noqa: E402
+from utils.nfv3_relabel import relabel_chunk  # noqa: E402
 
 WINDOW = pd.Timedelta(seconds=30)
 EXPECTED = {'windows': 429, 'flows': 191_679, 'positives': 3_434}   # graph-building manifest

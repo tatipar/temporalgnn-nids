@@ -1,6 +1,11 @@
 """Compare NF-v3 flow statistics of the same traffic type between noise-labeled hosts, same-image controls, and all other hosts (Thursday)."""
+import os, sys
 import numpy as np, pandas as pd
-df = pd.read_csv('/home/tati/Downloads/cicids2018v3_thu0103.csv')
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from audit_config import DAYS, MATCHED  # noqa: E402
+
+df = pd.read_csv(DAYS['thu']['csv'])
 KEY = ['FLOW_START_MILLISECONDS', 'IPV4_SRC_ADDR', 'L4_SRC_PORT', 'IPV4_DST_ADDR', 'L4_DST_PORT', 'PROTOCOL']
 df = df.drop_duplicates(KEY)
 NOISE = {f'172.31.69.{i}' for i in (5, 8, 9, 10, 12, 14, 16, 17)}
@@ -27,7 +32,8 @@ for t, m in types.items():
             row['median gap s'] = round(gaps.median(), 1)
         out.append(row)
 res = pd.DataFrame(out)
-res.to_csv('/home/tati/data/cic-ids2018/analysis/matched/flow_stats_by_group_thu.csv', index=False)
+os.makedirs(MATCHED, exist_ok=True)
+res.to_csv(os.path.join(MATCHED, 'flow_stats_by_group_thu.csv'), index=False)
 pd.set_option('display.width', 250)
 for t in types:
     print('\n==', t); print(res[res.type == t].drop(columns='type').set_index('group').T.to_string())

@@ -12,7 +12,10 @@ Data lives outside the repository, in `~/data/cic-ids2018/`:
 - Model scores and IP attribution: `~/data/nids-mitre-results/extracted/`, produced by
   `code/python/notebook/paper_eight_models_ip_label_audit_colab.ipynb`.
 
-Several scripts hard-code these paths; edit them before running elsewhere.
+These paths are defaults set in `audit_config.py`. Change them with the environment variables `CICIDS_DATA`,
+`NFV3_WED_CSV`, `NFV3_THU_CSV` and `NIDS_RESULTS`.
+
+The *noise hosts* of these scripts are the *positive hosts* of the paper.
 
 | Script | Purpose |
 |---|---|
@@ -20,7 +23,6 @@ Several scripts hard-code these paths; edit them before running elsewhere.
 | `pcaplib.py` | Minimal pure-Python pcap/Ethernet/IPv4 reader used by the pcap scripts |
 | `zip_list.py` | List members of a remote S3 `pcap.zip`/`logs.zip` without downloading it |
 | `pcap_fetch.py`, `pcap_fetch_lib.py` | Download single zip members via HTTP range requests |
-| `nfv3_relabel.py` | Liu et al. correction rules (copy of the module from commit 2086405, `feat/fair-retrain-clean`) |
 | `load_nfv3.py` | Load a day CSV with timestamps, original/corrected labels and duplicate counts |
 | `nfv3_label_audit.py <day>` | Labels vs Liu rules, labeled sources, timing vs attack span, tail sources, matched-behaviour label rates, duplicates by host group, controls |
 | `pcap_dns_join.py <day>` | Join NF-v3 DNS flows to pcap DNS queries (host, source port, query ID); label rate per domain |

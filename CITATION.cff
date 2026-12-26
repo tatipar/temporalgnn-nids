@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Attack Detection or Host Recognition? Per-Host Memory in Temporal Graph Neural Networks for Intrusion Detection (code)"
+authors:
+  - family-names: Parlanti
+    given-names: Tatiana S.
+    orcid: "https://orcid.org/0009-0000-7644-8328"
+  - family-names: Catania
+    given-names: Carlos A.
+    orcid: "https://orcid.org/0000-0002-1749-310X"
+  - family-names: Pacini
+    given-names: Elina
+    orcid: "https://orcid.org/0000-0003-2882-766X"
+repository-code: "https://github.com/tatipar/temporalgnn-nids"
+license: MIT

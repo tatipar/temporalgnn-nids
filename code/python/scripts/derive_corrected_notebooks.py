@@ -89,7 +89,7 @@ CUTOFF_VAL = pd.Timestamp("2018-02-28 16:56:00")
 TIME_WINDOW_SEC = 30  # Each graph represents 30 seconds
 CHUNK_SIZE = 1000000   # Rows to read at a time in RAM
 REPO_URL = "https://github.com/tatipar/temporalgnn-nids.git"
-REPO_BRANCH = "feat/fair-comparison-corrected"
+REPO_BRANCH = "main"
 REPO_DIR = "/content/temporalgnn-nids-corrected"
 '''
 
@@ -210,7 +210,7 @@ WED_MANIFEST_PATH = f"./dataset_processed_dedup_{SPLIT_MODE}_{LABEL_MODE}/build_
 TIME_WINDOW_SEC = 30  # Each graph represents 30 seconds
 CHUNK_SIZE = 1000000   # Rows to read at a time in RAM
 REPO_URL = "https://github.com/tatipar/temporalgnn-nids.git"
-REPO_BRANCH = "feat/fair-comparison-corrected"
+REPO_BRANCH = "main"
 REPO_DIR = "/content/temporalgnn-nids-corrected"
 SPLIT_RULE = dict(mode=SPLIT_MODE, policy='whole_day_test2')
 '''

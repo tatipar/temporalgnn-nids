@@ -13,12 +13,11 @@ import numpy as np
 import pandas as pd
 
 REPO = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(REPO))
+sys.path[:0] = [str(REPO), str(Path(__file__).resolve().parent)]
+from audit_config import DAYS, MATCHED, RESULTS  # noqa: E402
 from utils.nfv3_dedup import DEDUP_KEY  # noqa: E402
 
-CSV = Path.home() / 'Downloads/cicids2018v3_thu0103.csv'
-BASE = Path.home() / 'data/nids-mitre-results/extracted'
-OUT = Path.home() / 'data/cic-ids2018/analysis/matched'
+CSV, BASE, OUT = Path(DAYS['thu']['csv']), Path(RESULTS), Path(MATCHED)
 FACT = BASE / 'results_stgnn_factorial_dedup_historical_split_original_v1'
 MODELS = {
     'M0_P0': FACT / 'M0_P0/seed_99',

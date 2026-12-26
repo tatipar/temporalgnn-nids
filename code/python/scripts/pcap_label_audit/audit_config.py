@@ -1,7 +1,8 @@
 """Shared configuration for the NF-v3 / PCAP label audit: paths, hosts and documented attack windows.
 
 Paths default to the layout used during the audit and can be overridden with environment variables:
-CICIDS_DATA (data root), NFV3_WED_CSV and NFV3_THU_CSV (NF-v3 day CSVs).
+CICIDS_DATA (data root), NFV3_WED_CSV and NFV3_THU_CSV (NF-v3 day CSVs), and NIDS_RESULTS (local copy of
+the result folders that the notebooks write on Drive, needed only by the model-score scripts).
 """
 import os
 import re
@@ -9,6 +10,8 @@ from collections import defaultdict
 
 DATA = os.environ.get('CICIDS_DATA', os.path.expanduser('~/data/cic-ids2018'))
 OUT = os.path.join(DATA, 'analysis', 'label_audit')
+MATCHED = os.path.join(DATA, 'analysis', 'matched')
+RESULTS = os.environ.get('NIDS_RESULTS', os.path.expanduser('~/data/nids-mitre-results/extracted'))
 
 KEY = ['FLOW_START_MILLISECONDS', 'IPV4_SRC_ADDR', 'L4_SRC_PORT', 'IPV4_DST_ADDR', 'L4_DST_PORT', 'PROTOCOL']
 
@@ -23,7 +26,7 @@ def _hosts(*last):
 
 
 # Documented attack span per day: earliest start and latest end over the Dropbox, victim-attacker
-# communication and Nmap intervals in nfv3_relabel.py (Unix seconds, UTC).
+# communication and Nmap intervals in utils/nfv3_relabel.py (Unix seconds, UTC).
 DAYS = {
     'wed': dict(
         name='Wednesday-28-02-2018',
